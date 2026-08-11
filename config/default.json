@@ -1,0 +1,9 @@
+{
+  "source_dir": "d:\\096072\\Desktop\\工作流审批附件",
+  "fee_rates_path": "references/fee_rates.json",
+  "test_limit": 10,
+  "labor_unit_price": 320,
+  "city_transport_daily_limit": 50,
+  "non_standard_threshold": 5000,
+  "map_screenshot_tolerance": 1.05
+}

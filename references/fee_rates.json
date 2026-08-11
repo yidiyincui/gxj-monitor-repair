@@ -1,0 +1,112 @@
+{
+  "_source": "d:\\096072\\Desktop\\采购工作交接\\【2、本地化招标策略】\\12、下单清单&费率汇总\\【中标供应商费率】.xlsx",
+  "_frozen_date": "2026-08-11",
+  "_note": "GXJ监控维修专用费率表 - 管理费=材料费合计×weak_current_repair_rate(弱电维修管理费)",
+  "description": "中标供应商费率表 - 监控维修专用(弱电维修管理费率)",
+  "suppliers": [
+    {
+      "name": "陕西欣美网络科技有限公司",
+      "region": "江苏",
+      "region_keywords": ["江苏"],
+      "cities": "苏州、南京、淮安、徐州",
+      "weak_current_repair_rate": 0.03,
+      "site_monitoring_mgmt_rate": 0.07
+    },
+    {
+      "name": "河南硕华智能科技有限公司",
+      "region": "湖北、湖南、江西",
+      "region_keywords": ["湖北", "湖南", "江西"],
+      "cities": "武汉、长沙、南昌",
+      "weak_current_repair_rate": 0.02,
+      "site_monitoring_mgmt_rate": 0.13
+    },
+    {
+      "name": "上海哲裕机电设备工程有限公司",
+      "region": "西北（陕西、宁夏、甘肃、青海）",
+      "region_keywords": ["西北", "陕西", "宁夏", "甘肃", "青海"],
+      "cities": "西安、兰州",
+      "weak_current_repair_rate": 0.114,
+      "site_monitoring_mgmt_rate": 0.114
+    },
+    {
+      "name": "上海哲裕机电设备工程有限公司",
+      "region": "西北（新疆、西藏）",
+      "region_keywords": ["新疆", "西藏"],
+      "cities": "乌鲁木齐",
+      "weak_current_repair_rate": 0.128,
+      "site_monitoring_mgmt_rate": 0.128
+    },
+    {
+      "name": "上海栗朗机电设备有限公司",
+      "region": "上海",
+      "region_keywords": ["上海"],
+      "cities": "上海",
+      "weak_current_repair_rate": 0.09,
+      "site_monitoring_mgmt_rate": 0.05
+    },
+    {
+      "name": "深圳市中鑫隆建设工程有限公司",
+      "region": "广东广西海南",
+      "region_keywords": ["广东", "广西", "海南"],
+      "cities": "深圳、广州 / 顺德二选一、南宁、海口",
+      "weak_current_repair_rate": 0.05,
+      "site_monitoring_mgmt_rate": 0.12
+    },
+    {
+      "name": "北京金戈视讯科技有限公司",
+      "region": "京津",
+      "region_keywords": ["京津", "北京", "天津"],
+      "cities": "北京、天津",
+      "weak_current_repair_rate": 0.0644,
+      "site_monitoring_mgmt_rate": 0.1
+    },
+    {
+      "name": "深圳市百威凯科技有限公司",
+      "region": "西南",
+      "region_keywords": ["西南", "四川", "贵州", "重庆", "云南"],
+      "cities": "成都、贵阳、重庆、昆明",
+      "weak_current_repair_rate": 0.06,
+      "site_monitoring_mgmt_rate": 0.12
+    },
+    {
+      "name": "河北兴越建设工程有限公司",
+      "region": "山东",
+      "region_keywords": ["山东"],
+      "cities": "济南、青岛",
+      "weak_current_repair_rate": 0,
+      "site_monitoring_mgmt_rate": 0.07
+    },
+    {
+      "name": "河北兴越建设工程有限公司",
+      "region": "河南、安徽",
+      "region_keywords": ["河南", "安徽"],
+      "cities": "郑州、合肥",
+      "weak_current_repair_rate": 0,
+      "site_monitoring_mgmt_rate": 0.07
+    },
+    {
+      "name": "沈阳辰星智能系统工程有限公司",
+      "region": "东北",
+      "region_keywords": ["东北", "黑龙江", "吉林", "辽宁"],
+      "cities": "哈尔滨、长春、沈阳",
+      "weak_current_repair_rate": 0.05,
+      "site_monitoring_mgmt_rate": 0.15
+    },
+    {
+      "name": "杭州卓效建设工程有限公司",
+      "region": "浙江、福建",
+      "region_keywords": ["浙江", "福建"],
+      "cities": "杭州、宁波、金华、厦门/泉州 二选一",
+      "weak_current_repair_rate": 0.075,
+      "site_monitoring_mgmt_rate": 0.075
+    },
+    {
+      "name": "河北晟源冀烨建筑工程有限公司",
+      "region": "河北、山西、内蒙",
+      "region_keywords": ["河北", "山西", "内蒙", "内蒙古"],
+      "cities": "呼和浩特、太原、石家庄、保定",
+      "weak_current_repair_rate": 0.08,
+      "site_monitoring_mgmt_rate": 0.05
+    }
+  ]
+}
