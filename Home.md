@@ -1,1 +1,0 @@
-# FXJ monitor repair audit
